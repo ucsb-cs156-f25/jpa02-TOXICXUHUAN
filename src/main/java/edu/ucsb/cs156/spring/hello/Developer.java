@@ -36,7 +36,7 @@ public class Developer {
     public static Team getTeam() {
         Team team = new Team("f25-03");
         team.addMember("Terry");
-        team.addMember("Chengchang");
+        team.addMember("Chenchang");
         team.addMember("Dylan");
         team.addMember("Joshua");
         team.addMember("Tarang");
