@@ -40,7 +40,7 @@ public class Developer {
         team.addMember("Dylan C.");
         team.addMember("Joshua C.");
         team.addMember("Tarang S.");
-        team.addMember("Adam W.");
+        team.addMember("Adam Yitao W.");
         return team;
     }
 }
